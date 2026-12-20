@@ -1,0 +1,9 @@
+/* Temporary bar for choosing between the two designs. */
+.design-switch { display: flex; align-items: center; justify-content: center; min-height: 3rem; padding: .25rem 1rem; background: #24222c; color: #d9dde6; font: 500 .98rem/1.2 Hanken, system-ui, sans-serif; }
+.design-switch span { margin-right: 1rem; }
+.design-switch a { display: grid; place-items: center; min-height: 2.5rem; padding: 0 1.1rem; border: 1px solid #77808f; color: #fff; font-weight: 600; text-decoration: none; }
+.design-switch a:first-of-type { border-radius: 4px 0 0 4px; }
+.design-switch a:last-of-type { border-radius: 0 4px 4px 0; border-left: 0; }
+.design-switch a:hover { background: #3d3a47; }
+.design-switch a[aria-current] { background: #f47421; border-color: #f47421; color: #1d130b; }
+@media (max-width: 26rem) { .design-switch span { font-size: .9rem; margin-right: .6rem; } .design-switch a { padding: 0 .7rem; } }
